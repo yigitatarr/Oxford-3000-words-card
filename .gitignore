@@ -1,0 +1,8 @@
+.DS_Store
+.derived/
+__MACOSX/
+.pydeps/
+*.zip
+*.pdf
+*.xcuserstate
+xcuserdata/
